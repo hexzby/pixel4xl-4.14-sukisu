@@ -1,0 +1,6 @@
+id=coral_kernel_modules
+name=Pixel 4 XL Custom Kernel Modules
+version=1.0
+versionCode=1
+author=yuan
+description=Load custom 4.14.276 kernel modules and boot ADSP
